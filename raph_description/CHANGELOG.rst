@@ -2,6 +2,9 @@
 Changelog for package raph_description
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.2.0 (2026-12-01)
+------------------
+
 1.1.0 (2026-03-25)
 ------------------
 * fix: IMU frame orientation for upside-down camera setup (`#16 <https://github.com/Rapha-Rover/rapha_common/issues/16>`_)
